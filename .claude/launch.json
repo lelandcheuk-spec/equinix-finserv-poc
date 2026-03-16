@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "finserv-poc",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "/Users/lelandcheuk/equinix-finserv-poc", "-l", "8090"],
+      "port": 8090
+    }
+  ]
+}
